@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yangu Desk | You Bring the Problem. We Handle the Tech.</title>
+  <meta name="description" content="Done-for-you personal tech & digital assistance in Kampala. Online forms, passport photo formatting, CVs, ID recovery, and verification services handled via WhatsApp." />
+  <meta name="theme-color" content="#14213D" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="images/Logo.png" alt="" />
+        </span>
+        <span>Yangu Desk</span>
+      </a>
+      <a href="https://wa.me." target="_blank" rel="noopener" class="btn-wa-sm">
+        <span>WhatsApp: 0752 566 630</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="pill">Done-For-You Tech &amp; Digital Desk • Kampala</span>
+      <h1>You bring the problem.<br>We handle the tech.</h1>
+      <p>No complicated apps to download or confusing websites to figure out. Tap any service card below to view the exact cost and turnaround time, then send your request straight to our WhatsApp.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me." target="_blank" rel="noopener" class="btn-wa-lg">
+          <span>Chat on WhatsApp (0752 566 630)</span>
+        </a>
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      </div>
+      <div class="hero-note">Fast response • Pay via Mobile Money after previewing your work</div>
+    </div>
+  </section>
+
+  <main class="container" id="services">
+    <div class="section-header">
+      <h2>What We Sort For You</h2>
+      <p>ID recovery and gadget/scammer trace-link services are live now. Other services are coming soon.</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-filter="all">All Services (8)</button>
+      <button class="tab-btn" data-filter="daily">Forms, Photos &amp; CVs</button>
+      <button class="tab-btn" data-filter="safety">Verification &amp; Recovery</button>
+    </div>
+
+    <div class="grid" id="servicesGrid"></div>
+
+    <div class="custom-box">
+      <div>
+        <h3>Stuck on another online or phone task?</h3>
+        <p>Send us a voice note or screenshot on WhatsApp—if it involves a website, document, or phone setting, we will sort it out.</p>
+      </div>
+      <a href="https://wa.me" target="_blank" rel="noopener" class="btn-wa-lg">
+        <span>Ask on WhatsApp (0752 566 630)</span>
+      </a>
+    </div>
+  </main>
+
+  <section class="steps-section">
+    <div class="section-header">
+      <h2>How Yangu Desk Works</h2>
+      <p>Three simple steps from your phone—no laptop or tech skills needed.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-box">
+        <div class="step-num">1</div>
+        <h4>Tap &amp; Send on WhatsApp</h4>
+        <p>Pick the service you need and send us a voice note, photo, or quick message on <strong>0752 566 630</strong>.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">2</div>
+        <h4>We Handle the Tech</h4>
+        <p>We process your forms, resize photos, verify screenshots, or build your documents cleanly behind the scenes.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">3</div>
+        <h4>Preview &amp; Pay via MoMo</h4>
+        <p>Receive your confirmation slip, report, or finished file directly on WhatsApp and pay easily via Mobile Money.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Yangu Desk</h3>
+    <p><em>"You bring the problem. We handle the tech."</em></p>
+    <p>Kampala, Uganda • WhatsApp &amp; Calls: <a href="https://wa.me" class="footer-contact">0752 566 630</a></p>
+  </footer>
+
+  <a href="https://wa.me?text=Hello%20Yangu%20Desk%2C%20I%20need%20help%20with%20a%20task." target="_blank" rel="noopener" class="floating-wa">
+    <span>💬 WhatsApp 0752566630</span>
+  </a>
+
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Close details">✕</button>
+      <div class="modal-icon" id="modalIcon">📄</div>
+      <h3 class="modal-title" id="modalTitle">Service Title</h3>
+      <p class="modal-desc" id="modalDesc">Service description goes here.</p>
+
+      <div class="info-pills">
+        <div class="info-box">
+          <div class="info-label">Service Cost</div>
+          <div class="info-value" id="modalCost">UGX 10,000</div>
+        </div>
+        <div class="info-box">
+          <div class="info-label">Turnaround Time</div>
+          <div class="info-value" id="modalDuration">30 Mins – 2 Hrs</div>
+        </div>
+      </div>
+
+      <div class="checklist-box">
+        <h4>What to Send Us on WhatsApp</h4>
+        <ul id="modalRequirements"></ul>
+      </div>
+
+      <a href="#" target="_blank" rel="noopener" class="modal-wa-btn" id="modalWaLink">
+        <span>Send Request on WhatsApp (0752 566 630)</span>
+      </a>
+      <div class="direct-number-note">Direct WhatsApp &amp; Calls: <strong>0752 566 630</strong></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
