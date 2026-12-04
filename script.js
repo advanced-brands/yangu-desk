@@ -3,6 +3,40 @@ const WHATSAPP_NUMBER = "256752566630";
 // Edit service prices, durations, or descriptions below anytime
 const SERVICES = [
   {
+    id: "website-design",
+    category: "web",
+    icon: "💻",
+    badge: "Website & Hosting",
+    badgeClass: "badge-popular",
+    title: "Website Design, Rebuild & Hosting",
+    shortDesc: "Build a new website, refresh an existing one, or renew your domain and hosting—with full access to your site files and accounts.",
+    fullDesc: "We build new websites, redesign existing sites, and help renew domain and hosting subscriptions. After delivery, you receive the complete project files and owner/admin access to the site and related accounts, so you can manage or move it as you choose.",
+    cost: "Custom Quote",
+    duration: "Based on project scope",
+    requirements: [
+      "Your business name and a brief of the website or changes you need",
+      "Existing website URL and domain/hosting renewal date, if applicable",
+      "Content, branding, and preferred features"
+    ]
+  },
+  {
+    id: "ecommerce-platform",
+    category: "web",
+    icon: "🛒",
+    badge: "E-Commerce",
+    badgeClass: "badge-popular",
+    title: "E-Commerce & Business Management Platform",
+    shortDesc: "Online stores with easy product browsing, stock and inventory control, order management, and financial tracking.",
+    fullDesc: "We create e-commerce platforms that make it easy for customers to browse products while giving your team tools for business management, stock and inventory control, order handling, and sales and financial tracking.",
+    cost: "Custom Quote",
+    duration: "Based on project scope",
+    requirements: [
+      "Business details and the products you plan to sell",
+      "Stock, inventory, and order-management needs",
+      "Payment, delivery, and financial reporting requirements"
+    ]
+  },
+  {
     id: "portal-forms",
     comingSoon: true,
     category: "daily",
